@@ -1,0 +1,9 @@
+<h2>Welcome {{name}}</h2>
+
+<input [(ngModel)]="name">
+
+<p>Hello {{name}}</p>
+
+<a routerLink="/home">Home</a>
+
+<router-outlet></router-outlet>

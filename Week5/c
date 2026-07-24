@@ -1,0 +1,37 @@
+body{
+    margin:0;
+    font-family:Arial;
+}
+
+header{
+    background:#2196F3;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+.container{
+    display:flex;
+    flex-wrap:wrap;
+}
+
+aside{
+    flex:1;
+    background:#ddd;
+    padding:20px;
+}
+
+.cards{
+    flex:3;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:15px;
+    padding:20px;
+}
+
+.card{
+    background:#4CAF50;
+    color:white;
+    padding:30px;
+    text-align:center;
+}
