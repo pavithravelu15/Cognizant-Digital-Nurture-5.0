@@ -1,0 +1,21 @@
+
+git clone https://github.com/user/project.git
+
+
+git checkout -b feature-login
+
+
+git add .
+git commit -m "Add login feature"
+
+
+git push origin feature-login
+
+
+git pull origin main
+
+git add .
+git commit -m "Resolve merge conflict"
+
+
+git push origin feature-login
