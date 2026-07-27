@@ -1,0 +1,9 @@
+1. Write a Python program to implement Binary Search using recursion with time complexity analysis.
+
+2. Develop a React To-Do application using Hooks and Local Storage with CRUD operations.
+
+3. Create a REST API using Express.js and MongoDB for Student Management with CRUD endpoints.
+
+4. Write a Java program to implement Dijkstra's Shortest Path Algorithm using Priority Queue.
+
+5. Build a responsive HTML/CSS/JavaScript Weather Dashboard that fetches live weather data using an API.
